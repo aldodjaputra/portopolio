@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>User Profile Page</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&amp;family=Merriweather:ital,wght@0,300;0,400;0,700;1,300;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<style type="text/tailwindcss">.wave-background {
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuBocPIaZ3IKMasfGalOatMBQVPPiWwYvNbgDDlK6Mxoz9m-MW3TU8NddHdIJhy6FGeO9yIQZ0DGYnpM62A_GvsuuycqmZhQ6vqS7iNWuAHHV7uXMhXb8l2fbK_PfEbaUbNF7v6Y5htRGdW2zEnUVVjbpKKRixoOb-X1rCdL3bMEza7C_qjULY4Yz6sdrqK-NtgqLMsxJgzchQFjz7KJMqXd_LMWkbwrgkfqQ0JWHdGoeKv5OPVp-Ai690tMvMcOz_AvLMIjboXwVGxf);
+    background-size: cover;
+    background-position: center bottom;position: relative;
+    overflow: hidden
+    }.wave-background::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(to top, rgba(240, 247, 250, 0.5) 0%, rgba(240, 247, 250, 0) 50%);pointer-events: none
+    }
+.dark .wave-background {
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuBocPIaZ3IKMasfGalOatMBQVPPiWwYvNbgDDlK6Mxoz9m-MW3TU8NddHdIJhy6FGeO9yIQZ0DGYnpM62A_GvsuuycqmZhQ6vqS7iNWuAHHV7uXMhXb8l2fbK_PfEbaUbNF7v6Y5htRGdW2zEnUVVjbpKKRixoOb-X1rCdL3bMEza7C_qjULY4Yz6sdrqK-NtgqLMsxJgzchQFjz7KJMqXd_LMWkbwrgkfqQ0JWHdGoeKv5OPVp-Ai690tMvMcOz_AvLMIjboXwVGxf)
+    }
+.dark .wave-background::before {
+    background: linear-gradient(to top, rgba(30, 41, 59, 0.5) 0%, rgba(30, 41, 59, 0) 50%);}</style>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            // Light & airy color scheme: soft sky blues, sandy beiges, foamy whites
+            "coastal-blue-light": "#B2D9EA", // Soft sky blue
+            "coastal-blue-dark": "#366C8C", // Deeper ocean blue for dark mode
+            "sandy-beige-light": "#F0F7FA", // Foamy white / lightest sand for background
+            "sandy-beige-card": "#E6EFF4", // Slightly darker beige for cards
+            "sandy-beige-text": "#6B7C8C", // Muted blue-grey for main text
+            "foamy-white": "#FFFFFF", // Pure white for contrast
+            "accent-blue": "#4A90E2", // A clear, vibrant blue for links/icons
+            // Dark mode adaptations
+            "dark-background": "#1E293B", // Dark navy/ocean deep
+            "dark-card": "#2D4054", // Slightly lighter dark card
+            "dark-text": "#E0E7ED", // Light grey-blue for text
+            "dark-accent": "#87CEEB", // Lighter blue for dark mode accents
+          },
+          fontFamily: {
+            display: ["Playfair Display", "serif"], // Retain for titles
+            body: ["Merriweather", "serif"], // More classic, yet readable
+          },
+          borderRadius: {
+            DEFAULT: "0.5rem", // 8px
+            lg: "1rem", // Larger for a softer feel
+          },
+        },
+      },
+    };
+  </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }.decorative-border, .decorative-hr {
+        border: none;
+        border-image-source: none;
+        padding: 0;
+        background-image: none;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-body bg-sandy-beige-light dark:bg-dark-background text-sandy-beige-text dark:text-dark-text">
+<div class="min-h-screen p-4 sm:p-6">
+<main class="max-w-md mx-auto">
+<header class="text-center mb-8">
+<h1 class="font-display text-4xl text-coastal-blue-dark dark:text-coastal-blue-light tracking-wider">HALAMAN PROFIL</h1>
+<p class="mt-2 text-sm italic text-sandy-beige-text dark:text-dark-text">Kenalkan aku.</p>
+</header>
+<section class="bg-foamy-white dark:bg-dark-card shadow-lg rounded-lg overflow-hidden mb-8">
+<div class="wave-background pt-16 pb-8 px-4 relative flex flex-col items-center">
+<div class="absolute top-0 left-0 right-0 h-1/2 bg-coastal-blue-light dark:bg-coastal-blue-dark opacity-70"></div>
+<h2 class="font-display text-3xl mt-4 relative z-10" style="color: #58696c;">Christyan aldo</h2>
+<p class="mt-1 text-sm text-sandy-beige-text dark:text-dark-text relative z-10" >Designer &amp; Photographer</p>
+</div>
+<div class="p-6 text-sm bg-foamy-white dark:bg-dark-card -mt-8 relative z-0 rounded-b-lg">
+<p class="text-center text-sm px-2 mb-6 border-b border-sandy-beige-card dark:border-dark-background pb-4 italic">
+            "Orang yang mencoba untuk menangkap 2 burung tidak akan menangkap keduanya."
+          </p>
+<div class="space-y-4">
+<div class="flex items-center text-sandy-beige-text dark:text-dark-text">
+<span class="material-icons text-accent-blue dark:text-dark-accent mr-3 text-xl">location_on</span>
+<span>Kabupaten Malang</span>
+</div>
+<div class="flex items-center text-sandy-beige-text dark:text-dark-text">
+<span class="material-icons text-accent-blue dark:text-dark-accent mr-3 text-xl">link</span>
+<a class="hover:underline text-accent-blue dark:text-dark-accent" href="https://www.youtube.com/@obamium123">Link youtube</a>
+</div>
+<div class="flex items-center text-sandy-beige-text dark:text-dark-text">
+<span class="material-icons text-accent-blue dark:text-dark-accent mr-3 text-xl">calendar_today</span>
+<span>Sailed on 25th July 2007</span>
+</div>
+</div>
+</div>
+</section>
+<section class="mt-10">
+<h3 class="font-display text-2xl text-center text-coastal-blue-dark dark:text-coastal-blue-light mb-6">Portofolio dan Pencapaian</h3>
+<div class="space-y-6">
+<div class="bg-sandy-beige-card dark:bg-dark-card rounded-lg shadow-md border-l-4 border-accent-blue dark:border-dark-accent overflow-hidden relative" style="padding-top: 100%;">
+  <img src="https://picsum.photos/600?random=1" alt="Sample image for The Coral Reef Catalog" class="absolute inset-0 w-full h-full object-cover"/>
+</div>
+<div class="bg-sandy-beige-card dark:bg-dark-card rounded-lg shadow-md border-l-4 border-accent-blue dark:border-dark-accent overflow-hidden relative" style="padding-top: 100%;">
+  <img src="https://picsum.photos/600?random=2" alt="Sample image for Tidal Wave Responsiveness" class="absolute inset-0 w-full h-full object-cover"/>
+</div>
+<div class="bg-sandy-beige-card dark:bg-dark-card rounded-lg shadow-md border-l-4 border-accent-blue dark:border-dark-accent overflow-hidden relative" style="padding-top: 100%;">
+  <img src="https://picsum.photos/600?random=3" alt="Sample image for Oceanic UI Award" class="absolute inset-0 w-full h-full object-cover"/>
+</div>
+<div class="bg-sandy-beige-card dark:bg-dark-card rounded-lg shadow-md border-l-4 border-accent-blue dark:border-dark-accent overflow-hidden relative" style="padding-top: 100%;">
+  <img src="https://picsum.photos/600?random=4" alt="Sample image 4" class="absolute inset-0 w-full h-full object-cover"/>
+</div>
+<div class="bg-sandy-beige-card dark:bg-dark-card rounded-lg shadow-md border-l-4 border-accent-blue dark:border-dark-accent overflow-hidden relative" style="padding-top: 100%;">
+  <img src="https://picsum.photos/600?random=5" alt="Sample image 5" class="absolute inset-0 w-full h-full object-cover"/>
+</div>
+<div class="bg-sandy-beige-card dark:bg-dark-card rounded-lg shadow-md border-l-4 border-accent-blue dark:border-dark-accent overflow-hidden relative" style="padding-top: 100%;">
+  <img src="https://picsum.photos/600?random=6" alt="Sample image 6" class="absolute inset-0 w-full h-full object-cover"/>
+</div>
+<div class="bg-sandy-beige-card dark:bg-dark-card rounded-lg shadow-md border-l-4 border-accent-blue dark:border-dark-accent overflow-hidden relative" style="padding-top: 100%;">
+  <img src="https://picsum.photos/600?random=7" alt="Sample image 7" class="absolute inset-0 w-full h-full object-cover"/>
+</div>
+</div>
+</section>
+<footer class="text-center mt-12 mb-4">
+<a href="https://example.com" target="_blank" rel="noopener noreferrer">
+  <div class="h-px bg-sandy-beige-card dark:bg-dark-card w-1/2 mx-auto mb-4"></div>
+</a>
+<p class="text-xs text-sandy-beige-text dark:text-dark-text mt-4">Navigated with care, inspired by the depths.</p>
+<a href="https://example.org" target="_blank" rel="noopener noreferrer">
+  <div class="h-px bg-sandy-beige-card dark:bg-dark-card w-1/2 mx-auto mt-4"></div>
+</a>
+</footer>
+</main>
+</div>
+</body></html>
